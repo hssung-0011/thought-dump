@@ -1,0 +1,19 @@
+{
+  "name": "Thought Dump",
+  "short_name": "Dump",
+  "description": "생각을 정리 없이 바로 던져두는 비공개 마크다운 문서함",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f1ea",
+  "theme_color": "#f5f1ea",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
